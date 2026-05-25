@@ -108,14 +108,6 @@ Agent → 调用 KNN 检索 → 展示 Top 5
 Agent → 一键执行去噪 + 分类 + 相似检索
 ```
 
-## 🎯 学习路线
-
-本项目是 **FastAPI → Agent → K8s** AI 应用工程路线中的实战项目。
-
-- [x] FastAPI 工程化（Pydantic / Swagger / 异常处理）
-- [x] AI Agent 对话接口（意图路由 + 工具调用）
-- [ ] K8s 容器化部署（规划中）
-
 ## 📄 License
 
 MIT
