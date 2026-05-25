@@ -1,0 +1,45 @@
+# 模型权重文件（通过训练脚本重新生成）
+*.pt
+*.pth
+*.npy
+*.onnx
+*.h5
+*.keras
+
+# 数据集（太大，不上传）
+common/dataset/
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# 临时文件
+tmp/
+temp/
